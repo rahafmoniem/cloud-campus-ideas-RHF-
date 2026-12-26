@@ -24,3 +24,14 @@ The proposed platform would include:
 - University students who need easy access to course materials.
 - University instructors who share lectures and educational resources.
 - Teaching assistants who help organize and distribute learning materials.
+
+
+## 4. Expected Benefits
+
+- **Centralized Access:** Keep course materials organized in one accessible location.
+- **Time Saving:** Help students find the resources they need more easily.
+- **Better Collaboration:** Make sharing and updating educational materials easier for students and instructors.
+
+## 5. Project Scope
+
+This repository presents a conceptual cloud computing idea and demonstrates GitHub project management and collaboration practices. It does not require building an actual application or deploying cloud services.
